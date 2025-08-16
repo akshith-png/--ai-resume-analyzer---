@@ -19,4 +19,3 @@ A full-stack AWS-powered app that scores resumes using NLP and entity extraction
 | Database   | DynamoDB                                    |
 | Infra      | IAM, Resource Tagging, Cost Optimization    |
 
-## 📁 Project Structure
